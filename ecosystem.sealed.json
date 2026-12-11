@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-finance-digital-twin",
+  "iv": "bg0gozjJjNzcixu1",
+  "authTag": "L1O7mwH4ZZcPICwJbnIqew",
+  "ciphertext": "D9IGSilZRtC9u4M_bJEa6mnmpwO-tdB2_KMDUVx3U9batYF6lGbTfCQKZZ-i6tsLmxpboZOah5ivbtqeYGMbE1oUkmeM0VuyWKf70WAOUZbwVlxJy-5tXh6I5fH7JQ4eua195JZSdg34JefSwzgeqREOHG9G74TvYhI5wSwOCu7_HdxCcz3CibpZ4h_ZkvN2DQPFF4TBMA76PY4Tm3xZE40bUYtHVgbJoA4DFJ9TNdN_ASw6IJV5eGEUpUwNNdUFfxke8XXSmUnUirivgsbfptAp8M0WHEj0-648IcZR3Q9CCsYCtOFIziuaTSyfHuo7SNrcNKKn-rhP2lCWyq4ocxjJljFbVzIhaAxrxYOIKAwn-mh_huR93Mr3Y_57fM44k6t9DTkzi_a2e3IgREbRago-oM_R3vZwpwB6qD9DcrO1rvu2sJDSEV3BK9SRsVTJ8lkYfL_bx45CuYAlbS92lYFUFta-jowxBNq0Ah6jlEYvMruC-UJFKcHOtiibbcaBpVBtZdzDyhd7yI5WTqAjKQJmq-5vf6VvdXIQNTRSI9sAX8RXf8oEuaL-1vd6gtP3_ZUbpCQDSB8kqDgaTo1XMiG3jCwJNaOrM9O4_2GDhhDIZFNxfcXIuKsdU8kkW_Y_MN-kaXs4x44cLFJbbBXJtZ_PZfL6GrxQXJwS2Fj5H8GtxoucWIvnZMllad3W5f2a8UNF0enhLPYQWYy7r9EjaG3RDJM39EIaGFBfk7YRC6cPYQH-PadtbOmu5lcKiQ",
+  "encryptedAt": "2026-12-11T07:18:31.762Z"
+}

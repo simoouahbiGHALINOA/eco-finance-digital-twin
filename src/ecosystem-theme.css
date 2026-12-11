@@ -1,0 +1,21 @@
+:root {
+  --accent: #a25b86;
+  --accent-soft: rgba(162, 91, 134, 0.15);
+  --accent-strong: #d28bb6;
+  --accent-light: #fab3de;
+  --accent-secondary: #7ebdc5;
+  --accent-complement: #5da479;
+  --accent-dark: #762f5a;
+  --accent-border: rgba(162, 91, 134, 0.45);
+  --accent-border-soft: rgba(162, 91, 134, 0.28);
+  --accent-glow: rgba(162, 91, 134, 0.25);
+  --accent-tint: rgba(118, 47, 90, 0.22);
+}
+
+:root[data-theme='light'] {
+  --accent: #762f5a;
+  --accent-soft: rgba(118, 47, 90, 0.12);
+  --accent-strong: #a25b86;
+  --accent-border: rgba(118, 47, 90, 0.45);
+  --accent-glow: rgba(118, 47, 90, 0.22);
+}
